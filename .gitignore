@@ -1,0 +1,63 @@
+# .NET build, publish, and test output
+**/[Bb]in/
+**/[Oo]bj/
+**/publish/
+**/TestResults/
+**/coverage/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.xml
+*.nupkg
+*.snupkg
+
+# Visual Studio and per-user settings
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# VS Code: keep portable project configuration
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+
+# Node.js and Angular (keep package lockfiles tracked)
+**/node_modules/
+**/dist/
+**/.angular/
+**/.nx/
+**/out-tsc/
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local secrets, certificates, and private publish settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pfx
+*.p12
+*.key
+*.pubxml
+
+# Logs, temporary files, and OS metadata
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini
